@@ -4,7 +4,7 @@ from auditlog.registry import auditlog
 from django.db import models
 from django.utils.translation import gettext_lazy as _
 from django.utils.translation import pgettext_lazy
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 from enumfields import EnumField
 
 from field_permissions.registry import field_permissions
